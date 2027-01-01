@@ -1,0 +1,15 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://campaign/chapter.tscn" id="1"]
+[ext_resource type="Script" path="res://campaign/objective.gd" id="2"]
+
+[node name="Homecoming" instance=ExtResource("1")]
+chapter_title = "Homecoming"
+
+[node name="Neighborhood" parent="." index="2"]
+homecoming = true
+
+[node name="DoorstepMarker" type="Marker3D" parent="Objectives" index="0"]
+position = Vector3(0, 0, -6.38)
+script = ExtResource("2")
+instructions = "Bark at the lit front door."

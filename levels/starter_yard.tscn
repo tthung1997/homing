@@ -1,0 +1,17 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://campaign/chapter.tscn" id="1"]
+[ext_resource type="Script" path="res://campaign/objective.gd" id="2"]
+
+[node name="StarterYard" instance=ExtResource("1")]
+chapter_title = "Starter Yard"
+
+[node name="ScarfMarker" type="Marker3D" parent="Objectives" index="0"]
+position = Vector3(-1.84, 0.07, 0.55)
+script = ExtResource("2")
+instructions = "Sniff the scarf by the shop."
+
+[node name="GateMarker" type="Marker3D" parent="Objectives" index="1"]
+position = Vector3(0, 0, -6.48)
+script = ExtResource("2")
+instructions = "Follow the scent to the service gate."

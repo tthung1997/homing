@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "art_direction_brief": "README.md",
+  "assets": [
+    {
+      "id": "tideward-neighborhood",
+      "role": "Starter Yard and Homecoming environments",
+      "paths": ["art/afterhours.gd", "campaign/chapter.tscn"],
+      "technical": {
+        "axis": "Godot +Y up, -Z into the street",
+        "scale": "Meters",
+        "collision": "Simplified static boxes for the ground, gate and street walls"
+      },
+      "source": {"kind": "original procedural project assets", "tool": "Godot 4.7", "external_assets": false},
+      "status": "prototype"
+    },
+    {
+      "id": "wet-masonry",
+      "role": "Weathered walls, stone paths and reflective wet pavers",
+      "paths": ["art/street_surface.gdshader"],
+      "technical": {"mapping": "World space", "textures": 0, "renderer": "Forward+"},
+      "source": {"kind": "original project shader", "tool": "Godot shading language", "external_assets": false},
+      "status": "prototype"
+    },
+    {
+      "id": "player-corgi",
+      "role": "Player silhouette, face, coat, harness and locomotion",
+      "paths": ["corgi/corgi.tscn", "corgi/corgi_sculpt.glb", "corgi/source/sculpt_corgi.py", "corgi/corgi_model.gd", "corgi/coat.gdshader", "corgi/eye.gdshader", "corgi/harness.gd"],
+      "technical": {"pivot": "Ground level", "forward": "-Z", "collision": "Capsule", "animation": "10-joint skin with procedural trot, idle and sniff", "finish": "Matte rust and cream with distance-filtered fur detail and player-only neutral fill"},
+      "source": {
+        "kind": "Original sculpt, rig and materials; photos and user concepts used only as visual references",
+        "tool": "Python (NumPy, scikit-image) and Godot 4.7",
+        "external_assets": false,
+        "visual_references": [
+          {
+            "url": "https://commons.wikimedia.org/wiki/File:Pembroke_Welsh_Corgi.jpg",
+            "creator": "Marsiyanka",
+            "license": "CC BY-SA 3.0",
+            "role": "Long, low body and short legs"
+          },
+          {
+            "url": "https://commons.wikimedia.org/wiki/File:Welsh_Pembroke_Corgi.jpg",
+            "creator": "Dog breed facts",
+            "license": "CC BY-SA 4.0",
+            "role": "Broad cheeks, tapered muzzle, rounded ear tips, white blaze and tailless silhouette"
+          },
+          {
+            "kind": "User-provided front, profile and rear-three-quarter concepts",
+            "role": "Forward-set amber eyes, relaxed pant, broad ruff and compact dark harness with cyan indicators"
+          }
+        ]
+      },
+      "status": "prototype"
+    }
+  ]
+}
